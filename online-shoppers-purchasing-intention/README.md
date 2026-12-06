@@ -1,5 +1,4 @@
-# Online Shoppers Purchasing Intention — классификация покупок
-
+# Online Shoppers Purchasing Intention
 **Задача:** бинарная классификация сессий интернет-магазина — предсказать,
 завершится ли сессия покупкой (`Revenue`).
 
