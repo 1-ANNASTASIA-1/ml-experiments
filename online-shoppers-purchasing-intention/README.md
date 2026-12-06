@@ -4,8 +4,7 @@
 
 ## Данные
 
-Датасет [Online Shoppers Purchasing Intention](https://www.kaggle.com/datasets/imakash3011/online-shoppers-purchasing-intention-dataset):
-12 330 сессий, 18 признаков, скачивается автоматически через `kagglehub`.
+Датасет [Online Shoppers Purchasing Intention](https://www.kaggle.com/datasets/imakash3011/online-shoppers-purchasing-intention-dataset)
 
 Типы признаков:
 - 7 `int64` + 7 `float64` (числовые),
